@@ -2,8 +2,7 @@
 
 let content;
 function greet(content) {
-    console.log(content);
-    
+  console.log(content);
 }
 
-greet('Hello World');
+greet("Hello World");

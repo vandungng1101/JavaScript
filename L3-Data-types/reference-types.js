@@ -24,31 +24,30 @@
 
 // Object: đại diện cho một tập hợp các thuộc tính và các phương thức
 let personP = {
-    fullName: 'Nguyen Van P',
-    age: 33,
-    address: 'HaNoi',
-    greet: function() {
-        console.log("Info: fullname: "+ this.fullName + ", age: " + this.age);
-        console.log(`Info: fullname: ${this.fullName}, age: ${this.age}`);  // String Literals JS
-    }
-}
+  fullName: "Nguyen Van P",
+  age: 33,
+  address: "HaNoi",
+  greet: function () {
+    console.log("Info: fullname: " + this.fullName + ", age: " + this.age);
+    console.log(`Info: fullname: ${this.fullName}, age: ${this.age}`); // String Literals JS
+  },
+};
 
 console.log("fullName: ", personP.fullName);
 
 personP.greet();
 
-
 // Array: một loại đối tượng lưu trữ danh sách các giá trị
 // các giá trị bắt đầu index từ 0
-let fruits = ['banana', 'apple', 'orange', 'cherry', 'mango'];
+let fruits = ["banana", "apple", "orange", "cherry", "mango"];
 
 console.log(fruits[0]);
 console.log(fruits[4]);
 
 // function: đại diện cho các hàm xử lý, một đối tượng đặc biệt
 function info(name, age) {
-    console.log(`info: name: ${name} and age: ${age}`);
+  console.log(`info: name: ${name} and age: ${age}`);
 }
-let name = 'Dung';
+let name = "Dung";
 let age = 24;
 info(name, age);

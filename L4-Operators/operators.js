@@ -2,11 +2,11 @@
 // + - * / % **
 
 // Assignment operators - Toán tử gán
-// += -= /= *= %= 
+// += -= /= *= %=
 // a+=5 === a = a+5
 
 // Comparison operators - Toán tử so sánh
-// > < >= <= == != 
+// > < >= <= == !=
 // === so sánh tuyệt đối, bằng nhau và cùng data type
 
 // Logical operators - Toán tử logic
@@ -34,7 +34,3 @@
 // console.log(a~b); // đảo ngược bit 0 thành 1 và 1 thành 0, ~a=-(a+1)
 // a<<b dịch sang trái 1 vị trí
 // a>>b dịch sang phải 1 vị trí
-
-
-
-

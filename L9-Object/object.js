@@ -31,24 +31,19 @@ person.position = {
 };
 
 // 2 cách truy cập đến thuộc tính
-console.log(person['name']);
+console.log(person["name"]);
 console.log(person.name);
 
 // Thêm sửa xóa
-person.id = 'p464366363';
+person.id = "p464366363";
 console.log(person);
 
 person.name = `Data`;
 console.log(person);
 
 delete person.id;
-console.log((person));
+console.log(person);
 
 // Lặp qua các thuộc tính
 
 // Đối tượng chứa các thuộc tính là method function
-
-
-
-
-

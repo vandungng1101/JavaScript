@@ -5,5 +5,3 @@ console.log(b);
 let aa = 10;
 let bb = ++aa; // a=11 tăng 1 trước rồi mới thực hiện
 console.log(bb);
-
-

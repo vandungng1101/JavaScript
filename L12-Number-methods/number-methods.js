@@ -21,33 +21,31 @@ console.log(num3.toString()); // '255'
 console.log(isFinite(123)); // true
 console.log(isFinite(Infinity)); // false
 console.log(isFinite(-Infinity)); // false
-console.log(isFinite('123')); // true vì khi dùng isFinite sẽ chuyển chuỗi thành number
+console.log(isFinite("123")); // true vì khi dùng isFinite sẽ chuyển chuỗi thành number
 
 // Kiểm tra số nguyên: true/false
 console.log(Number.isInteger(123)); // true
-console.log(Number.isInteger('123')); // false. Không tự chuyển thành number như isfinite
+console.log(Number.isInteger("123")); // false. Không tự chuyển thành number như isfinite
 
 // Kiểm tra số nguyên an toàn: true/false
 // Số nguyên an toàn: -(2^53-1) đến 2^53-1
 console.log(Number.isSafeInteger(3939933838383838383838388)); // false
 console.log(Number.isSafeInteger(393)); // true
 
-
 // NaN === not a number, xuất hiện khi 1 phép toán không thực hiện được
-console.log(0/0); // NaN
-console.log(parseInt('sss')); // không chuyển thành số nguyên NaN
-console.log(parseFloat('wwd43')); // không chuyển thành số thực NaN
+console.log(0 / 0); // NaN
+console.log(parseInt("sss")); // không chuyển thành số nguyên NaN
+console.log(parseFloat("wwd43")); // không chuyển thành số thực NaN
 console.log(Number.NaN === NaN); // không so sánh được false
 
 // kiểm tra NaN true/false
-console.log(isNaN(0/0)); // true
+console.log(isNaN(0 / 0)); // true
 
 // Chuyển sang số nguyên, đọc từ trái sang phải nếu không phân tích được thành số thì dừng
-console.log(parseInt('123344444')); //123344444
-
+console.log(parseInt("123344444")); //123344444
 
 // chuyển sang số thực
-console.log(parseFloat('1.2222fdd6566')); // 1.2222
+console.log(parseFloat("1.2222fdd6566")); // 1.2222
 
 // Trả về giá trị gốc của đối tượng Number
 // Dùng trích xuất giá trị số từ đối tượng Number
@@ -59,8 +57,7 @@ const value = num1.valueOf();
 console.log(value); // 1234
 
 console.log(new Date().valueOf()); // trả về timestampt thời điển chạy code. Mã định danh thời gian
-console.log(new Date('2026-12-07').valueOf());// 1796601600000
-
+console.log(new Date("2026-12-07").valueOf()); // 1796601600000
 
 // Giá trị lớn nhất mà JS có thể dại diện
 // Một số lớn hơn giá trị này là vô cực
@@ -72,15 +69,3 @@ console.log(Number.MAX_VALUE - Number.MAX_VALUE === Number.MAX_VALUE); // false
 
 // Number.POSITIVE_INFINITY giá trị dương vô cùng có thể đại diện
 // Number.NEGATIVE_INFINITY giá trị âm vô cùng có thể dại diện
-
-
-
-
-
-
-
-
-
-
-
-

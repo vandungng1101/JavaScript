@@ -39,13 +39,12 @@ for (let key in personP) {
 }
 
 //for...of lặp qua các giá trị interable của object (những đối tượng có thể lặp): array, string,...
-let fruits = ['banana', 'apple', 'orange', 'cherry', 'mango'];
+let fruits = ["banana", "apple", "orange", "cherry", "mango"];
 for (let element of fruits) {
-    console.log(element);
+  console.log(element);
 }
 
-let strEx = 'JavaScript';
-for(let str of strEx) {
-    console.log(str);
+let strEx = "JavaScript";
+for (let str of strEx) {
+  console.log(str);
 }
-
